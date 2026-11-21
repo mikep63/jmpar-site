@@ -15,6 +15,8 @@ Plain HTML and one shared `style.css`; no build step and no third-party scripts,
 | https://jmpar.com/astrotonight/ | `astrotonight/index.html` | DeepSky Tonight App Store Support URL |
 | https://jmpar.com/astrotonight/privacy/ | `astrotonight/privacy/index.html` | DeepSky Tonight App Store Privacy Policy URL |
 | https://jmpar.com/astrotonight/catalog-data/ | `astrotonight/catalog-data/index.html` | DeepSky Tonight catalogue credits and CC BY-SA modifications |
+| https://jmpar.com/baseball-records/ | `baseball-records/index.html` | Baseball Records App Store Support URL |
+| https://jmpar.com/baseball-records/privacy/ | `baseball-records/privacy/index.html` | Baseball Records App Store Privacy Policy URL |
 
 Add each new app as `<app>/index.html` and `<app>/privacy/index.html`, plus a card on the home page.
 A privacy page must match what the app actually does, so update it if an app starts using the
