@@ -26,12 +26,19 @@ network, location, analytics or stored data.
 
 ## Hosting
 
-- Repo must be public (GitHub Free only serves Pages from public repos).
-- Settings → Pages: deploy from branch `main`, folder `/ (root)`. Custom domain `jmpar.com`
-  (the `CNAME` file sets it), Enforce HTTPS on.
-- Domain registered at Cloudflare. DNS records, all set to **DNS only** (grey cloud):
-  - `A` `jmpar.com` → 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
-  - `AAAA` `jmpar.com` → 2606:50c0:8000::153, 2606:50c0:8001::153, 2606:50c0:8002::153, 2606:50c0:8003::153
-  - `CNAME` `www` → `mikep63.github.io`
-- Domain verified under GitHub profile Settings → Pages, so no one else can claim it.
-- Email: Cloudflare Email Routing forwards support@jmpar.com to a personal inbox.
+- **Cloudflare Pages** publishes this (private) repository: project `jmpar-site`, production branch
+  `main`, build command `sh build.sh`, build output directory `dist`. `build.sh` copies everything
+  except Markdown, `LICENSE`, `CNAME` and itself, so notes like this one are not published.
+  `_headers` sets the response headers.
+- Custom domains on the Pages project: `jmpar.com` and `www.jmpar.com`. Cloudflare creates their DNS
+  records when they are added (the old GitHub Pages `A`, `AAAA` and `www` `CNAME` records must be
+  deleted first).
+- The app websites are their own Pages projects, from their own private repositories:
+  `deepsky.jmpar.com` (astrotonight-web), `baseball.jmpar.com` (baseball-records, output `docs`),
+  `dxdial.jmpar.com` (dxdial, output `docs`).
+- Their old GitHub Pages addresses (`mikep63.github.io/astrotonight-web/`, `/baseball-records/`,
+  `/dxdial/`) are served by the public `mikep63.github.io` repository, which forwards each to its
+  new address and carries the reader's saved settings, logbook and favorites across.
+- Domain registered at Cloudflare. Email: Cloudflare Email Routing forwards support@jmpar.com to a
+  personal inbox.
+- Until 2026-12 this site was on GitHub Pages from a public repository (`CNAME` is left from then).
