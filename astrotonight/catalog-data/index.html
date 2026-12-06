@@ -10,7 +10,7 @@
   <header>
     <a class="site" href="/">jmpar apps</a>
     <h1>Catalog Data and License</h1>
-    <p class="lead">Last updated November 2026</p>
+    <p class="lead">Last updated December 2026</p>
   </header>
 
   <main>
@@ -54,11 +54,16 @@
         a duplicate of IC&nbsp;1005, and the surviving entry carries no NGC
         cross-reference of its own; the NGC designation is recorded on it so
         the object appears under both catalogues.</li>
+      <li><strong>One position correction</strong> — OpenNGC's addendum gives
+        Melotte&nbsp;72 a right ascension of 07:28:38.8, a transposition of
+        07:38:28.8, where SIMBAD, the Gaia cluster censuses, the MWSC catalogue
+        (which OpenNGC itself cites) and Dias et al. 2002 all place it. The
+        corrected value is used.</li>
       <li><strong>One type-code correction</strong> — NGC&nbsp;6611 (M16) is
         tagged as a nebula in OpenNGC; it is the star cluster (IC&nbsp;4703 is
         the nebula it illuminates), matching SIMBAD/NED classification.</li>
       <li><strong>Common names</strong> — 45 Messier objects, 28 Caldwell
-        objects, and 42 other objects gain common names absent from OpenNGC
+        objects, and 49 other objects gain common names absent from OpenNGC
         (sourced from Wikipedia's Messier/Caldwell tables, or well-established
         astrophotography usage), appended after any name OpenNGC already lists.</li>
       <li><strong>Herschel 400 program</strong> — encoded as a set of 402 NGC
@@ -72,11 +77,49 @@
         automatic cross-reference detection didn't catch it.</li>
     </ul>
 
+    <h2 id="catalogs-1-6">Melotte, Collinder, Abell and other notable objects</h2>
+    <p>DeepSky Tonight 1.6 adds four catalog files of its own. Two draw on
+    Wikipedia, which is licensed CC BY-SA 4.0, so all four are published here
+    under the same license:</p>
+    <div class="files">
+      <a href="data/Melotte.csv">Melotte.csv</a>
+      <a href="data/Collinder.csv">Collinder.csv</a>
+      <a href="data/PN.csv">PN.csv</a>
+      <a href="data/Notable.csv">Notable.csv</a>
+    </div>
+    <ul>
+      <li><strong>Melotte and Collinder catalogues</strong> (Melotte, P. J. 1915,
+        MmRAS 60, 175; Collinder, P. 1931, Annals of the Observatory of Lund 2, 1):
+        catalog numbers, NGC/IC identities, names and magnitudes from Wikipedia's
+        <a href="https://en.wikipedia.org/wiki/Melotte_catalogue">Melotte catalogue</a> and
+        <a href="https://en.wikipedia.org/wiki/Collinder_catalogue">Collinder catalogue</a>
+        lists (CC BY-SA 4.0). Positions and sizes of the clusters with no NGC/IC
+        number from Dias, W. S. et al. 2002, A&amp;A 389, 871 (VizieR B/ocl) and
+        Kharchenko, N. V. et al. 2013, A&amp;A 558, A53 (VizieR J/A+A/558/A53),
+        and SIMBAD. Collinder's list omits two scattered moving groups.</li>
+      <li><strong>Abell planetary nebulae</strong> (PN.csv; Abell, G. O. 1966, ApJ
+        144, 259): the full list, less six objects SIMBAD no longer counts as
+        planetary nebulae. Positions, sizes and cross-identifications from SIMBAD;
+        constellations of the added objects from Roman, N. G. 1987, PASP 99, 695
+        (VizieR VI/42).</li>
+      <li><strong>Other notable objects</strong> (Notable.csv): a selection of
+        popular targets from catalogs the app does not carry in full. Positions and
+        sizes from SIMBAD, except the Squid Nebula (Ou&nbsp;4), centered on HR&nbsp;8119
+        after Corradi, R. L. M. et al. 2014, A&amp;A 570, A105, and Kemble's Cascade,
+        from Wikipedia (CC BY-SA 4.0).</li>
+    </ul>
+    <p>These files use OpenNGC's column layout. Where an object is already in
+    OpenNGC, its row names that object in the last column (<em>Same</em>), and
+    the app merges the two rather than listing the object twice.</p>
+    <p>This research has made use of the SIMBAD database, operated at CDS,
+    Strasbourg, France (Wenger, M. et al. 2000, A&amp;AS 143, 9).</p>
+
     <h2>License</h2>
     <p>This page's catalog text and the files linked above are licensed
     <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>,
     consistent with the original OpenNGC license. Attribution: catalog data
-    originally by Mattia Verga (OpenNGC); modifications by DeepSky Tonight.</p>
+    originally by Mattia Verga (OpenNGC); modifications by DeepSky Tonight.
+    Melotte and Collinder data in part from Wikipedia contributors (CC BY-SA 4.0).</p>
 
     <h2 id="other-catalogs">Other catalogs used</h2>
     <p>DeepSky Tonight also bundles data from these catalogues, obtained via the VizieR catalogue

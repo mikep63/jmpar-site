@@ -647,6 +647,9 @@
   "rcw_cross_reference_merges": {
     "132": "NGC6374"
   },
+  "right_ascension_corrections": {
+    "Mel072": "07:38:28.8"
+  },
   "sharpless_cross_reference_merges": {
     "131": "IC1396",
     "190": "IC1805",
