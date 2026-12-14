@@ -1,13 +1,17 @@
 Name;Type;RA;Dec;Const;MajAx;MinAx;V-Mag;Common names;Identifiers;Same
+Abell 426;GGroup;03:19:47.6;+41:30:54;Per;;;;Perseus Cluster;ACO 426;
+Arp 273;GPair;02:21:28.7;+39:22:32;And;;;;Rose Galaxy;Arp273,UGC 1810,UGC 1813;
 CRL 2688;PN;21:02:18.3;+36:41:37;Cyg;0.562;0.389;;Egg Nebula;CRL2688,AFGL 2688;
+CTB 1;SNR;23:59:13.0;+62:26:12;Cas;34;;;Garlic Nebula;CTB1,Abell 85,SNR G116.9+00.2;
 DWB 111;HII;20:16:00.0;+43:40:00;Cyg;;;;Propeller Nebula;DWB111,Simeis 57;
-JnEr 1;PN;07:57:51.6;+53:25:17;Lyn;6.333;6.333;;Jones-Emberson 1;JnEr1,PK 164+31.1;
+HD 44179;PN;06:19:58.2;-10:38:15;Mon;;;;Red Rectangle,Red Rectangle Nebula;AFGL 915,CRL 915;
+JnEr 1;PN;07:57:51.6;+53:25:17;Lyn;6.333;6.333;;Headphone Nebula;JnEr1,Jones-Emberson 1,PK 164+31.1;
 Kemble 1;*Ass;04:00:00.0;+63:00:00;Cam;180;;;Kemble's Cascade;Kemble1;
 LBN 437;RfN;22:32:12.0;+40:35:00;Lac;;;;Gecko Nebula;LBN437;
-M1-67;EmN;19:11:28.94;+16:51:56.5;;;;;;M1-67,Minkowski 1-67,WR 124;Sh2-80
 M1-92;PN;19:36:18.9;+29:32:50;Cyg;;;;Minkowski's Footprint,Footprint Nebula;Minkowski 1-92;
 M2-9;PN;17:05:38.0;-10:08:33;Oph;0.767;0.767;;Twin Jet Nebula,Minkowski's Butterfly;Minkowski 2-9;
 Ou 4;Neb;21:11:48.2;+59:59:12;Cep;60;;;Squid Nebula;Ou4;
+R Aqr;Neb;23:43:49.5;-15:17:04;Aqr;;;;R Aquarii;Ced 211,HD 222800;
 Stephenson 1;OCl;18:54:16.3;+36:53:56;Lyr;29.9;29.9;;Delta Lyrae Cluster;St 1,Steph 1;
-WR 134;EmN;20:10:14.2;+36:10:35;Cyg;;;;;WR134,HD 191765;
 vdB 152;RfN;22:13:27.0;+70:15:18;Cep;;;;Wolf's Cave Nebula;vdB152,Ced 201,LBN 531;
+WR 134;EmN;20:10:14.2;+36:10:35;Cyg;;;;;WR134,HD 191765;

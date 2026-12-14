@@ -136,6 +136,48 @@
     "NGC7662": 22,
     "NGC7814": 43
   },
+  "center_corrections": {
+    "IC1396": {
+      "dec": "+57:29:09.1",
+      "major_axis_arcmin": 170.0,
+      "ra": "21:39:00.32"
+    },
+    "IC2944": {
+      "dec": "-63:10:37.2",
+      "major_axis_arcmin": 80.0,
+      "ra": "11:37:20.11"
+    },
+    "LDN1235": {
+      "dec": "+73:09:00",
+      "major_axis_arcmin": 60.0,
+      "ra": "22:12:01.4"
+    },
+    "NGC1624": {
+      "dec": "+50:27:44.3",
+      "major_axis_arcmin": 5.8,
+      "ra": "04:40:36.52"
+    },
+    "NGC2237": {
+      "dec": "+04:47:37",
+      "major_axis_arcmin": null,
+      "ra": "06:32:26.8"
+    },
+    "NGC6334": {
+      "dec": "-35:50:59.6",
+      "major_axis_arcmin": 50.0,
+      "ra": "17:20:21.24"
+    },
+    "NGC6357": {
+      "dec": "-34:12:20.5",
+      "major_axis_arcmin": 90.0,
+      "ra": "17:26:30.95"
+    },
+    "NGC7822": {
+      "dec": "+67:09:24.3",
+      "major_axis_arcmin": 180.0,
+      "ra": "00:04:40.26"
+    }
+  },
   "extra_common_names_added": {
     "B72": "Snake Nebula",
     "B86": "Ink Spot",
@@ -148,6 +190,8 @@
     "IC1805": "Heart Nebula",
     "IC1848": "Soul Nebula",
     "IC2177": "Seagull Nebula",
+    "IC2602": "Southern Pleiades",
+    "IC2944": "Running Chicken Nebula",
     "IC4592": "Blue Horsehead Nebula",
     "IC4628": "Prawn Nebula",
     "LDN1082": "Dark Doodad Nebula",
@@ -160,21 +204,40 @@
     "NGC0055": "String of Pearls Galaxy",
     "NGC0281": "Pacman Nebula",
     "NGC0300": "Sculptor Pinwheel Galaxy",
+    "NGC0891": "Silver Sliver Galaxy,Outer Limits Galaxy",
     "NGC1333": "Embryo Nebula",
+    "NGC1365": "Great Barred Spiral Galaxy",
     "NGC1491": "Fossil Footprint Nebula",
+    "NGC1514": "Crystal Ball Nebula",
+    "NGC1624": "Tribble Nebula",
     "NGC1893": "Tadpole Cluster",
+    "NGC1999": "Rubber Stamp Nebula",
     "NGC2068": "Casper the Friendly Ghost Nebula",
     "NGC2170": "Angel Nebula",
     "NGC2264": "Cone Nebula",
-    "NGC2359": "Thor's Helmet",
+    "NGC2359": "Thor's Helmet,Duck Nebula",
+    "NGC2467": "Skull and Crossbones Nebula",
+    "NGC2936": "Penguin Galaxy",
+    "NGC3132": "Southern Ring Nebula",
+    "NGC3184": "Little Pinwheel Galaxy",
+    "NGC3324": "Gabriela Mistral Nebula",
+    "NGC3576": "Statue of Liberty Nebula",
+    "NGC3628": "Hamburger Galaxy",
+    "NGC4244": "Silver Needle Galaxy",
     "NGC4490": "Cocoon Galaxy",
     "NGC4656": "Hockey Stick Galaxy",
+    "NGC5394": "Heron Galaxy",
     "NGC5907": "Knife Edge Galaxy,Splinter Galaxy",
+    "NGC6164": "Dragon's Egg Nebula",
+    "NGC6188": "Fighting Dragons of Ara",
     "NGC6334": "Cat's Paw Nebula",
+    "NGC6337": "Cheerio Nebula",
     "NGC6357": "Lobster Nebula",
     "NGC6752": "Great Peacock Globular Cluster",
     "NGC6820": "Vulpecula Nebula",
     "NGC6866": "Kite Cluster",
+    "NGC6960": "Western Veil,Witch's Broom",
+    "NGC6979": "Pickering's Triangle",
     "NGC7008": "Fetus Nebula",
     "NGC7129": "Rosebud Nebula",
     "NGC7318": "Stephan's Quintet",
@@ -182,10 +245,34 @@
     "NGC7380": "Wizard Nebula",
     "NGC7789": "White Rose Cluster",
     "NGC7822": "Question Mark Nebula,Teddy Bear Nebula",
+    "Sh2-114": "Flying Dragon Nebula",
     "Sh2-129": "Flying Bat Nebula",
     "Sh2-132": "Lion Nebula",
     "Sh2-157": "Lobster Claw Nebula",
-    "Sh2-240": "Spaghetti Nebula"
+    "Sh2-240": "Spaghetti Nebula",
+    "Sh2-27": "Cobold Nebula,Zeta Ophiuchi Nebula",
+    "Sh2-308": "Dolphin Head Nebula",
+    "Sh2-80": "Merrill's Star Nebula"
+  },
+  "extra_identifiers_added": {
+    "IC4592": "vdB 100",
+    "LDN1235": "vdB 149,vdB 150",
+    "NGC2685": "Arp 336",
+    "NGC2936": "Arp 142",
+    "NGC3034": "Arp 337",
+    "NGC3189": "Arp 316,HCG 44",
+    "NGC3628": "Arp 317",
+    "NGC4038": "Arp 244",
+    "NGC4490": "Arp 269",
+    "NGC4676": "Arp 242",
+    "NGC5128": "Arp 153",
+    "NGC5194": "Arp 85",
+    "NGC5394": "Arp 84",
+    "NGC5457": "Arp 26",
+    "NGC7023": "vdB 139",
+    "NGC7318": "Arp 319,HCG 92",
+    "NGC7822": "Ced 214",
+    "Sh2-136": "vdB 141"
   },
   "herschel400_ngc_numbers": [
     40,
@@ -651,13 +738,17 @@
     "Mel072": "07:38:28.8"
   },
   "sharpless_cross_reference_merges": {
+    "108": "IC1318",
     "131": "IC1396",
     "190": "IC1805",
+    "212": "NGC1624",
     "236": "IC0410",
     "275": "NGC2237",
     "292": "IC2177"
   },
   "type_code_corrections": {
+    "IC1318": "HII",
+    "NGC6334": "HII",
     "NGC6611": "OCl"
   }
 }
