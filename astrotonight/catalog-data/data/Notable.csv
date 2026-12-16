@@ -1,7 +1,7 @@
 Name;Type;RA;Dec;Const;MajAx;MinAx;V-Mag;Common names;Identifiers;Same
 Abell 426;GGroup;03:19:47.6;+41:30:54;Per;;;;Perseus Cluster;ACO 426;
 Arp 273;GPair;02:21:28.7;+39:22:32;And;;;;Rose Galaxy;Arp273,UGC 1810,UGC 1813;
-CRL 2688;PN;21:02:18.3;+36:41:37;Cyg;0.562;0.389;;Egg Nebula;CRL2688,AFGL 2688;
+CRL 2688;PN;21:02:18.3;+36:41:37;Cyg;0.562;0.389;14.0;Egg Nebula;CRL2688,AFGL 2688;
 CTB 1;SNR;23:59:13.0;+62:26:12;Cas;34;;;Garlic Nebula;CTB1,Abell 85,SNR G116.9+00.2;
 DWB 111;HII;20:16:00.0;+43:40:00;Cyg;;;;Propeller Nebula;DWB111,Simeis 57;
 HD 44179;PN;06:19:58.2;-10:38:15;Mon;;;;Red Rectangle,Red Rectangle Nebula;AFGL 915,CRL 915;
