@@ -23,6 +23,10 @@
       entirely on your device. Your location is not sent anywhere unless you turn on the weather forecast
       (below). If you save a location by name (for example "Home" or a dark-sky site), it is kept only in the app's local
       database on your device. You can decline location access and enter a saved site instead.</p>
+    <p>The Apple Watch app asks for the watch's own location while you are using it, for the same purpose, and
+      works out the night, the Moon and the targets on the watch. It keeps the last place on the watch, so the
+      app and its complication can show tonight at once. That place is not sent anywhere unless you turn on
+      the weather forecast.</p>
 
     <h2>Weather forecast</h2>
     <p>DeepSky Tonight has an optional weather forecast, which is off unless you turn it on. If you turn it on,
@@ -32,6 +36,12 @@
       DeepSky Tonight does not store it remotely or share it with anyone else. The latest forecast is kept on
       your device so it can be shown without a signal. Turning the forecast off stops this and deletes the
       saved forecast.</p>
+    <p>The Apple Watch app shows the forecast only if you have turned it on in the iPhone app. The iPhone
+      passes that setting, and how far to round the location, straight to your watch. The watch then sends its
+      own location, rounded the same way, to Apple's WeatherKit service. If you add the complication to a
+      watch face or the widget to the Smart Stack, it does the same every few hours, for the last place the
+      watch app found. The latest forecast is kept on the watch. If you turn the forecast off on the iPhone,
+      the watch stops asking and deletes its forecast by the next time you open the watch app.</p>
     <p>The DeepSky Tonight website (deepsky.jmpar.com) has the same optional forecast, also off unless you turn
       it on. There the rounded location goes to the website itself, which passes it to Apple's WeatherKit
       service for the forecast and keeps no record of it. Readers asking for the same rounded point within
